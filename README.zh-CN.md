@@ -61,7 +61,7 @@ HappyWan（`Black Falcon` / `Wan 4.0`）于 **2026 年 12 月 4 日**首次在�
 完整网关耗时日志与双模型视频横评见：**[HappyWan 深度工程测评](https://apimodels.app/zh/happywan-review)** 与 **[HappyWan vs Seedance 2.5 对比页](https://apimodels.app/zh/happywan-vs-seedance-2-5)**。
 
 - **3D Previs 预演/动捕视频逐帧锁帧（`7.4/10`）：** 喂入高密度 3D 预演视频时偶发抽帧（`@JSFILMZ0412`），严格锁帧场景建议切回 `seedance-2.5`。
-- **固定 30 秒 720p 简单批量任务：** `seedance-2.5-lite` 一口价 `$2.50` 比 HappyWan（`$3.81`）省 34%。
+- **固定 30 秒 720p 简单批量任务：** `seedance-2.5-lite` 一口价 `$2.50` 比 HappyWan（`30 秒 × $0.10/秒 = $3.00`）省 17%。
 - **25 秒后三人以上高密度抢话：** 偶发声线串音，建议传 `audio: false` 后用同网关 [Seed Audio 1.5](https://apimodels.app/zh/docs/seed-audio) 分轨配音。
 - **参考图道具状态冲突与 AI 塑料脸继承：** 删减状态矛盾的参考图（`@niki2ai` 23 张精简为 21 张解决重复牡丹），并使用真实胶片毛孔质感人像。
 - **知名公众人物面孔：** 上游安全审核直接拦截（实扣 `$0.00`）。

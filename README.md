@@ -61,7 +61,7 @@ All 184 entries are available as individual Markdown files under [cases/](cases)
 Full telemetry & side-by-side clips: **[HappyWan Deep Engineering Review](https://apimodels.app/happywan-review)** and **[HappyWan vs Seedance 2.5](https://apimodels.app/happywan-vs-seedance-2-5)**.
 
 - **3D Previs / Mocap V2V motion guides (`7.4/10`):** Feeding a dense 3D blockout previs clip for frame-accurate motion transfer can introduce intermittent frame stutter (`@JSFILMZ0412`). Route strict previs V2V jobs at `<=720p` to `seedance-2.5`.
-- **Fixed 30-second 720p simple batches:** `seedance-2.5-lite` charges a flat `$2.50` per 30s 720p clip (with `<=9` ref images), beating HappyWan's `$3.81` (`30s * $0.127/s`).
+- **Fixed 30-second 720p simple batches:** `seedance-2.5-lite` charges a flat `$2.50` per 30s 720p clip (with `<=9` ref images), beating HappyWan's `$3.00` (`30s * $0.10/s`).
 - **3–4 overlapping speakers after 25 seconds:** Rapid ensemble banter past ~25s in pure T2V can cross voice timbres (`@x_nonotan`). Set `audio: false` and post-dub via [ByteDance Seed Audio 1.5](https://apimodels.app/docs/seed-audio).
 - **Contradictory reference sheets & waxy AI portraits:** Conflicting prop states duplicate props (`@niki2ai` fixed duplicate peonies by pruning 23 -> 21 sheets), and plastic AI skin transfers directly into video (`@WolfRiccardo`).
 - **Public-figure faces:** Blocked upstream by safety moderation (`$0.00` charged).
