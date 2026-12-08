@@ -30,7 +30,7 @@ HappyWan（`Black Falcon` / `Wan 4.0`）于 **2026 年 12 月 4 日**首次在�
 - [快速入口：互动量最高的 10 个代表案例](#快速入口互动量最高的-10-个代表案例)
 - [从 184 条实测归纳的 7 条 HappyWan 提示词与 API 铁律](#从-184-条实测归纳的-7-条-happywan-提示词与-api-铁律)
 - [五大真实翻车边界（什么情况不要硬用 HappyWan）](#五大真实翻车边界什么情况不要硬用-happywan)
-- [通过网页工作台、API、SDK、ComfyUI 与 MCP 调用 HappyWan（$0.0625/秒起）](#通过网页工作台apisdkcomfyui-与-mcp-调用-happywan00625秒起)
+- [通过网页工作台、API、SDK、ComfyUI 与 MCP 调用 HappyWan（$0.05/秒起）](#通过网页工作台apisdkcomfyui-与-mcp-调用-happywan005秒起)
 - [版权、署名与开源协议](#版权署名与开源协议)
 
 ## 快速入口：互动量最高的 10 个代表案例
@@ -281,12 +281,12 @@ HappyWan（`Black Falcon` / `Wan 4.0`）于 **2026 年 12 月 4 日**首次在�
 | HW183 | [45 秒零剪辑首抽冲击力实测(日本创作者 @brainbuster_st 对标 SD2.5)](cases/vs-seedance-benchmarks/HW183-45s-unedited-first-try-impact-test-compared-with-seedanc.md) | [@brainbuster_st](https://x.com/brainbuster_st) | 实测成片/横评说明 | 16:9 | [X 原帖](https://x.com/brainbuster_st/status/2129606199649939575) | [MP4](https://video.twimg.com/amplify_video/2129606129512812545/vid/avc1/854x480/Xto_0zjfxuNAMW5n.mp4?tag=29) |
 | HW184 | [65 秒竖屏葡语解析与盲测冠军样片展示(@oDaniloGato)](cases/vs-seedance-benchmarks/HW184-65s-vertical-portuguese-breakdown-arena-showcase-of-wan.md) | [@oDaniloGato](https://x.com/oDaniloGato) | 实测成片/横评说明 | 9:16 | [X 原帖](https://x.com/oDaniloGato/status/2129705113346326542) | [MP4](https://video.twimg.com/ext_tw_video/2129705072917360640/pu/vid/avc1/720x1280/ghI8UiQIjhQMq0sm.mp4?tag=12) |
 
-## 通过网页工作台、API、SDK、ComfyUI 与 MCP 调用 HappyWan（$0.0625/秒起）
+## 通过网页工作台、API、SDK、ComfyUI 与 MCP 调用 HappyWan（$0.05/秒起）
 
 HappyWan 永久正式版（GA，无预览期截止限制）已在 [apimodels.app](https://apimodels.app/zh/models/happywan) 开放全功能 7 模式网页工作台与统一异步视频端点 `POST https://api.apimodels.app/v1/video/generations`（`model: "happywan"` 与 `"happywan-prime"`）：
 
-- **Standard 标准档（`happywan`）：** **480P** `$0.0625/秒` · **720P（默认）** `$0.125/秒` · **1080P** `$0.25/秒`（比 Seedance 2.5 标准秒价低 48%–63%）
-- **Prime 高速档（`happywan-prime`）：** **480P** `$0.0971/秒` · **720P** `$0.20/秒` · **1080P** `$0.40/秒` 输出（输入参考视频折算为 `$0.0583 / $0.12 / $0.24 每秒`）
+- **Standard 标准档（`happywan`）：** **480P** `$0.05/秒` · **720P（默认）** `$0.10/秒` · **1080P** `$0.20/秒`（比 Seedance 2.5 标准秒价低 58%–70%）
+- **Prime 高速档（`happywan-prime`）：** **480P** `$0.0816/秒` · **720P** `$0.168/秒` · **1080P** `$0.336/秒` 输出（输入参考视频折算为 `$0.049 / $0.1008 / $0.2016 每秒`）
 - **失败或审核拒单：** `$0.00` 不扣费 · **按量预付费**（注册赠 `$0.20` 体验金，`$10` 起充，结果保留 30 天）
 - **创作者免 Key 中文在线工作台（新号送 75 免费积分，单次积分包不强制包月）：** [`happywan4.video/zh`](https://happywan4.video/zh) · [`happywan4.video`](https://happywan4.video)
 - **官方完整使用与提示词手册：** [`GUIDE.zh-CN.md`](GUIDE.zh-CN.md) · [`apimodels.app/zh/happywan-guide`](https://apimodels.app/zh/happywan-guide)

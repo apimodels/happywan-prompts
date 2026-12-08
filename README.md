@@ -30,7 +30,7 @@ All 184 entries are available as individual Markdown files under [cases/](cases)
 - [Start here: 10 highest-engagement cases](#start-here-10-highest-engagement-cases)
 - [Seven HappyWan prompting & API rules distilled from 184 runs](#seven-happywan-prompting--api-rules-distilled-from-184-runs)
 - [Five honest failure modes (when NOT to use HappyWan)](#five-honest-failure-modes-when-not-to-use-happywan)
-- [Run HappyWan via API, Playground, SDK, ComfyUI & MCP (`$0.0625/s – $0.25/s`)](#run-happywan-via-api-playground-sdk-comfyui--mcp-00625s--025s)
+- [Run HappyWan via API, Playground, SDK, ComfyUI & MCP (`$0.05/s – $0.20/s`)](#run-happywan-via-api-playground-sdk-comfyui--mcp-005s--020s)
 - [Credits, copyright and licence](#credits-copyright-and-licence)
 
 ## Start here: 10 highest-engagement cases
@@ -281,12 +281,12 @@ Playable gallery view: [https://apimodels.app/happywan-prompts/vs-seedance-bench
 | HW183 | [45s Unedited First-Try Impact Test Compared with Seedance 2.5 (@brainbuster_st)](cases/vs-seedance-benchmarks/HW183-45s-unedited-first-try-impact-test-compared-with-seedanc.md) | [@brainbuster_st](https://x.com/brainbuster_st) | Showcase / benchmark | 16:9 | [X](https://x.com/brainbuster_st/status/2129606199649939575) | [MP4](https://video.twimg.com/amplify_video/2129606129512812545/vid/avc1/854x480/Xto_0zjfxuNAMW5n.mp4?tag=29) |
 | HW184 | [65s Vertical Portuguese Breakdown & Arena Showcase of Wan 4.0 / Black Falcon](cases/vs-seedance-benchmarks/HW184-65s-vertical-portuguese-breakdown-arena-showcase-of-wan.md) | [@oDaniloGato](https://x.com/oDaniloGato) | Showcase / benchmark | 9:16 | [X](https://x.com/oDaniloGato/status/2129705113346326542) | [MP4](https://video.twimg.com/ext_tw_video/2129705072917360640/pu/vid/avc1/720x1280/ghI8UiQIjhQMq0sm.mp4?tag=12) |
 
-## Run HappyWan via API, Playground, SDK, ComfyUI & MCP (`$0.0625/s – $0.25/s`)
+## Run HappyWan via API, Playground, SDK, ComfyUI & MCP (`$0.05/s – $0.20/s`)
 
 HappyWan is permanently live in general availability (no preview expiration) across our full 7-mode Web Playground, REST API, SDK, ComfyUI nodes, and Claude Code / Cursor MCP on [apimodels.app](https://apimodels.app/models/happywan) (`POST https://api.apimodels.app/v1/video/generations`, `model: "happywan"` & `"happywan-prime"`):
 
-- **Standard (`happywan`):** **480P** `$0.0625/s` · **720P (default)** `$0.125/s` · **1080P** `$0.25/s` (48%–63% below Seedance 2.5 standard per second)
-- **Prime (`happywan-prime`):** **480P** `$0.0971/s` · **720P** `$0.20/s` · **1080P** `$0.40/s` output (input reference video discounted to `$0.0583 / $0.12 / $0.24/s`)
+- **Standard (`happywan`):** **480P** `$0.05/s` · **720P (default)** `$0.10/s` · **1080P** `$0.20/s` (58%–70% below Seedance 2.5 standard per second)
+- **Prime (`happywan-prime`):** **480P** `$0.0816/s` · **720P** `$0.168/s` · **1080P** `$0.336/s` output (input reference video discounted to `$0.049 / $0.1008 / $0.2016/s`)
 - **Failed or rejected tasks:** `$0.00` · **Prepaid pay-as-you-go** (`$0.20` signup trial credit, `$10` minimum top-up, 30-day output retention)
 - **Creator Browser Studio (75 free welcome credits, no API key):** [`happywan4.video`](https://happywan4.video) · [简体中文工作台 `happywan4.video/zh`](https://happywan4.video/zh)
 - **Official Usage & Prompting Guide:** [`apimodels.app/happywan-guide`](https://apimodels.app/happywan-guide) · [`GUIDE.zh-CN.md`](GUIDE.zh-CN.md)
