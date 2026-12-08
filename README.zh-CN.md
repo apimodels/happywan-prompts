@@ -1,6 +1,6 @@
 # HappyWan（阿里万相 4.0 / Wan 4.0 / Black Falcon）视频提示词与实测案例库：184 条 X 去重核验全集
 
-[English](README.md) · 简体中文 · [在 apimodels.app 在线播放全集](https://apimodels.app/zh/happywan-prompts) · [HappyWan 对比 Seedance 2.5](https://apimodels.app/zh/happywan-vs-seedance-2-5) · [HappyWan 深度工程测评](https://apimodels.app/zh/happywan-review)
+[English](README.md) · 简体中文 · [官方完整使用与提示词手册 (`GUIDE.zh-CN.md`)](GUIDE.zh-CN.md) · [在线交互指南](https://apimodels.app/zh/happywan-guide) · [在 apimodels.app 在线播放全集](https://apimodels.app/zh/happywan-prompts) · [免 Key 中文在线工作台 (`happywan4.video/zh`)](https://happywan4.video/zh) · [Hugging Face 数据集](https://huggingface.co/datasets/apimodels/happywan-prompts) · [对比 Seedance 2.5](https://apimodels.app/zh/happywan-vs-seedance-2-5) · [对比 Kling 4.0](https://apimodels.app/zh/happywan-vs-kling-4)
 
 收录 X 社区针对阿里巴巴第四代通义万相视频大模型 **HappyWan**（开发者常检索为 **Wan 4.0 / 万相 4.0**，公开视频竞技场盲测总榜第一代号 **Black Falcon / `wan_4_0_video_general`**）公开发布的 **184 条真实去重视频、逐字提示词、多模态参考拆解与 Seedance 2.5 同题横评**。
 
@@ -30,7 +30,7 @@ HappyWan（`Black Falcon` / `Wan 4.0`）于 **2026 年 12 月 4 日**首次在�
 - [快速入口：互动量最高的 10 个代表案例](#快速入口互动量最高的-10-个代表案例)
 - [从 184 条实测归纳的 7 条 HappyWan 提示词与 API 铁律](#从-184-条实测归纳的-7-条-happywan-提示词与-api-铁律)
 - [五大真实翻车边界（什么情况不要硬用 HappyWan）](#五大真实翻车边界什么情况不要硬用-happywan)
-- [通过 API 调用 HappyWan（$0.064/秒 – $0.253/秒）](#通过-api-调用-happywan0064秒--0253秒)
+- [通过网页工作台、API、SDK、ComfyUI 与 MCP 调用 HappyWan（$0.0625/秒起）](#通过网页工作台apisdkcomfyui-与-mcp-调用-happywan00625秒起)
 - [版权、署名与开源协议](#版权署名与开源协议)
 
 ## 快速入口：互动量最高的 10 个代表案例
@@ -281,13 +281,16 @@ HappyWan（`Black Falcon` / `Wan 4.0`）于 **2026 年 12 月 4 日**首次在�
 | HW183 | [45 秒零剪辑首抽冲击力实测(日本创作者 @brainbuster_st 对标 SD2.5)](cases/vs-seedance-benchmarks/HW183-45s-unedited-first-try-impact-test-compared-with-seedanc.md) | [@brainbuster_st](https://x.com/brainbuster_st) | 实测成片/横评说明 | 16:9 | [X 原帖](https://x.com/brainbuster_st/status/2129606199649939575) | [MP4](https://video.twimg.com/amplify_video/2129606129512812545/vid/avc1/854x480/Xto_0zjfxuNAMW5n.mp4?tag=29) |
 | HW184 | [65 秒竖屏葡语解析与盲测冠军样片展示(@oDaniloGato)](cases/vs-seedance-benchmarks/HW184-65s-vertical-portuguese-breakdown-arena-showcase-of-wan.md) | [@oDaniloGato](https://x.com/oDaniloGato) | 实测成片/横评说明 | 9:16 | [X 原帖](https://x.com/oDaniloGato/status/2129705113346326542) | [MP4](https://video.twimg.com/ext_tw_video/2129705072917360640/pu/vid/avc1/720x1280/ghI8UiQIjhQMq0sm.mp4?tag=12) |
 
-## 通过 API 调用 HappyWan（$0.064/秒 – $0.253/秒）
+## 通过网页工作台、API、SDK、ComfyUI 与 MCP 调用 HappyWan（$0.0625/秒起）
 
-HappyWan 已在 [apimodels.app](https://apimodels.app/zh/models/happywan) 统一异步视频端点 `POST https://api.apimodels.app/v1/video/generations`（`model: "happywan"`）开放调用：
+HappyWan 永久正式版（GA，无预览期截止限制）已在 [apimodels.app](https://apimodels.app/zh/models/happywan) 开放全功能 7 模式网页工作台与统一异步视频端点 `POST https://api.apimodels.app/v1/video/generations`（`model: "happywan"` 与 `"happywan-prime"`）：
 
-- **480P：** `$0.064/秒` · **720P（默认）：** `$0.127/秒` · **1080P：** `$0.253/秒`（标准秒价比 Seedance 2.5 低 47%–62%）
-- **失败或审核拒单：** `$0.00` · **按量预付费**（注册赠 `$0.20` 体验金，`$10` 起充，结果保留 30 天）
-- **零依赖 Python 示例：** [`starter/happywan_api_quickstart.py`](starter/happywan_api_quickstart.py) · **完整接口文档：** [`apimodels.app/zh/docs/happywan`](https://apimodels.app/zh/docs/happywan)
+- **Standard 标准档（`happywan`）：** **480P** `$0.0625/秒` · **720P（默认）** `$0.125/秒` · **1080P** `$0.25/秒`（比 Seedance 2.5 标准秒价低 48%–63%）
+- **Prime 高速档（`happywan-prime`）：** **480P** `$0.0971/秒` · **720P** `$0.20/秒` · **1080P** `$0.40/秒` 输出（输入参考视频折算为 `$0.0583 / $0.12 / $0.24 每秒`）
+- **失败或审核拒单：** `$0.00` 不扣费 · **按量预付费**（注册赠 `$0.20` 体验金，`$10` 起充，结果保留 30 天）
+- **创作者免 Key 中文在线工作台（新号送 75 免费积分，单次积分包不强制包月）：** [`happywan4.video/zh`](https://happywan4.video/zh) · [`happywan4.video`](https://happywan4.video)
+- **官方完整使用与提示词手册：** [`GUIDE.zh-CN.md`](GUIDE.zh-CN.md) · [`apimodels.app/zh/happywan-guide`](https://apimodels.app/zh/happywan-guide)
+- **开源 SDK、零显存 ComfyUI 节点与 Claude Code / Cursor MCP：** [`apimodels/happywan-sdk`](https://github.com/apimodels/happywan-sdk) · [`apimodels/ComfyUI-HappyWan`](https://github.com/apimodels/ComfyUI-HappyWan) · [`apimodels.app/zh/docs/mcp`](https://apimodels.app/zh/docs/mcp) · [`apimodels.app/zh/docs/happywan`](https://apimodels.app/zh/docs/happywan)
 
 ## 版权、署名与开源协议
 
