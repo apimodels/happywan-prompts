@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md) · [Official Prompting Manual (`GUIDE
 
 184 real videos, verbatim prompts, multimodal reference workflows, and head-to-head Seedance 2.5 comparisons posted on X for **HappyWan** — Alibaba's fourth-generation Tongyi Wan video foundation model (**Wan 4.0**), which ranked **#1 on blind community video arenas** under the stealth codename **Black Falcon** (`wan_4_0_video_general`).
 
-Disclosure: this repository is curated and maintained by [APIMODELS (`apimodels.app`)](https://apimodels.app), a unified multimodal AI API gateway where one API key calls [HappyWan (`model: "happywan"`)](https://apimodels.app/models/happywan), [ByteDance Seedance 2.5](https://apimodels.app/models/seedance-2.5), Kling 4.0, Veo 3.1, and 190+ other models. Everything under [cases/](cases) is creator work credited and linked directly to its original X post; [starter/happywan_api_quickstart.py](starter/happywan_api_quickstart.py) is our runnable zero-dependency API script.
+Disclosure: this repository is curated and maintained by [APIMODELS (`apimodels.app`)](https://apimodels.app), a multimodal AI creation studio, [Creator MCP platform (`/mcp`)](https://apimodels.app/mcp), and unified API where creators and developers use one prepaid USD balance across zero-code browser Playgrounds, Claude Desktop / Cherry Studio / ComfyUI MCP (with a permanent cloud character & voice Creator Asset Kit), and one API key for [HappyWan (`model: "happywan"`, 10% off official from `$0.045/s` until Dec 14)](https://apimodels.app/models/happywan), [Nano Banana 3](https://apimodels.app/models/nano-banana-3), [ByteDance Seedance 2.5](https://apimodels.app/models/seedance-2.5), Kling 4.0, Veo 3.1, and 190+ other models. Everything under [cases/](cases) is creator work credited and linked directly to its original X post; [starter/happywan_api_quickstart.py](starter/happywan_api_quickstart.py) is our runnable zero-dependency API script.
 
 ## Why 184 cases from 922 harvested X posts (transparent deduplication funnel)
 
@@ -30,7 +30,7 @@ All 184 entries are available as individual Markdown files under [cases/](cases)
 - [Start here: 10 highest-engagement cases](#start-here-10-highest-engagement-cases)
 - [Seven HappyWan prompting & API rules distilled from 184 runs](#seven-happywan-prompting--api-rules-distilled-from-184-runs)
 - [Five honest failure modes (when NOT to use HappyWan)](#five-honest-failure-modes-when-not-to-use-happywan)
-- [Run HappyWan via API, Playground, SDK, ComfyUI & MCP (`$0.05/s – $0.20/s`)](#run-happywan-via-api-playground-sdk-comfyui--mcp-005s--020s)
+- [Run HappyWan via Playground, Creator MCP, ComfyUI, SDK & API (`$0.045/s+` 10% Off Until Dec 14)](#run-happywan-via-api-playground-sdk-comfyui--mcp-005s--020s)
 - [Credits, copyright and licence](#credits-copyright-and-licence)
 
 ## Start here: 10 highest-engagement cases
@@ -281,13 +281,15 @@ Playable gallery view: [https://apimodels.app/happywan-prompts/vs-seedance-bench
 | HW183 | [45s Unedited First-Try Impact Test Compared with Seedance 2.5 (@brainbuster_st)](cases/vs-seedance-benchmarks/HW183-45s-unedited-first-try-impact-test-compared-with-seedanc.md) | [@brainbuster_st](https://x.com/brainbuster_st) | Showcase / benchmark | 16:9 | [X](https://x.com/brainbuster_st/status/2129606199649939575) | [MP4](https://video.twimg.com/amplify_video/2129606129512812545/vid/avc1/854x480/Xto_0zjfxuNAMW5n.mp4?tag=29) |
 | HW184 | [65s Vertical Portuguese Breakdown & Arena Showcase of Wan 4.0 / Black Falcon](cases/vs-seedance-benchmarks/HW184-65s-vertical-portuguese-breakdown-arena-showcase-of-wan.md) | [@oDaniloGato](https://x.com/oDaniloGato) | Showcase / benchmark | 9:16 | [X](https://x.com/oDaniloGato/status/2129705113346326542) | [MP4](https://video.twimg.com/ext_tw_video/2129705072917360640/pu/vid/avc1/720x1280/ghI8UiQIjhQMq0sm.mp4?tag=12) |
 
-## Run HappyWan via API, Playground, SDK, ComfyUI & MCP (`$0.05/s – $0.20/s`)
+## Run HappyWan via API, Playground, SDK, ComfyUI & MCP (`$0.045/s – $0.18/s` 10% Off Until Dec 14)
 
-HappyWan is permanently live in general availability (no preview expiration) across our full 7-mode Web Playground, REST API, SDK, ComfyUI nodes, and Claude Code / Cursor MCP on [apimodels.app](https://apimodels.app/models/happywan) (`POST https://api.apimodels.app/v1/video/generations`, `model: "happywan"` & `"happywan-prime"`):
+HappyWan is permanently live in general availability (no preview expiration) across our full 7-mode Web Playground, [Creator MCP Studio (`/mcp`)](https://apimodels.app/mcp), zero-VRAM ComfyUI nodes, SDK, and REST API on [apimodels.app](https://apimodels.app/models/happywan) (`POST https://api.apimodels.app/v1/video/generations`, `model: "happywan"` & `"happywan-prime"`):
 
-- **Standard (`happywan`):** **480P** `$0.05/s` · **720P (default)** `$0.10/s` · **1080P** `$0.20/s` (58%–70% below Seedance 2.5 standard per second)
-- **Prime (`happywan-prime`):** **480P** `$0.0816/s` · **720P** `$0.168/s` · **1080P** `$0.336/s` output (input reference video discounted to `$0.049 / $0.1008 / $0.2016/s`)
+- **Limited-Time 10% Off Official Price (until `2026-12-14 00:00 UTC`):**
+  - **Standard (`happywan`):** **480P** `$0.045/s` · **720P (default)** `$0.09/s` · **1080P** `$0.18/s` (**62%–73% below Seedance 2.5**; regular official-parity GA: `$0.05 / $0.10 / $0.20/s`)
+  - **Prime (`happywan-prime`):** **480P** `$0.07344/s` · **720P** `$0.1512/s` · **1080P** `$0.3024/s` output (`$0.0441 / $0.09072 / $0.18144/s` input ref video; regular GA: `$0.0816 / $0.168 / $0.336/s`)
 - **Failed or rejected tasks:** `$0.00` · **Prepaid pay-as-you-go** (`$0.20` signup trial credit, `$10` minimum top-up, 30-day output retention)
+- **Zero-Code Creator MCP Studio & Cloud Character/Voice Asset Kit:** [`apimodels.app/mcp`](https://apimodels.app/mcp) (one-click OAuth & `.mcpb` installer for Claude Desktop, Cherry Studio, ChatGPT & WorkBuddy)
 - **Creator Browser Studio (75 free welcome credits, no API key):** [`happywan4.video`](https://happywan4.video) · [简体中文工作台 `happywan4.video/zh`](https://happywan4.video/zh)
 - **Official Usage & Prompting Guide:** [`apimodels.app/happywan-guide`](https://apimodels.app/happywan-guide) · [`GUIDE.zh-CN.md`](GUIDE.zh-CN.md)
 - **Open-Source SDK, ComfyUI & MCP:** [`apimodels/happywan-sdk`](https://github.com/apimodels/happywan-sdk) · [`apimodels/ComfyUI-HappyWan`](https://github.com/apimodels/ComfyUI-HappyWan) · [`apimodels.app/docs/mcp`](https://apimodels.app/docs/mcp) · [`apimodels.app/docs/happywan`](https://apimodels.app/docs/happywan)

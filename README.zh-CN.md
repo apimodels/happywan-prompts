@@ -4,7 +4,7 @@
 
 收录 X 社区针对阿里巴巴第四代通义万相视频大模型 **HappyWan**（开发者常检索为 **Wan 4.0 / 万相 4.0**，公开视频竞技场盲测总榜第一代号 **Black Falcon / `wan_4_0_video_general`**）公开发布的 **184 条真实去重视频、逐字提示词、多模态参考拆解与 Seedance 2.5 同题横评**。
 
-声明：本仓库由多模态 AI API 统一网关 [APIMODELS (`apimodels.app`)](https://apimodels.app/zh) 整理维护。在 APIMODELS 上用同一把 API Key 即可按秒调用 [HappyWan (`model: "happywan"`)](https://apimodels.app/zh/models/happywan)、[字节 Seedance 2.5](https://apimodels.app/zh/models/seedance-2.5)、可灵 4.0、Veo 3.1 等 190+ 款模型。[cases/](cases) 下所有作品均署名并链回原作者 X 帖文；[starter/happywan_api_quickstart.py](starter/happywan_api_quickstart.py) 为我方编写的零依赖调用示例脚本。
+声明：本仓库由面向创作者与开发者的多模态 AI 创作工作台、MCP 创作室与统一 API 平台 [APIMODELS (`apimodels.app`)](https://apimodels.app/zh) 整理维护。在 APIMODELS 上既可使用零代码网页工作台与 [MCP 创作室（`/zh/mcp`，含永久角色与音色资产库）](https://apimodels.app/zh/mcp) 接入 Claude / Cherry Studio / ComfyUI，也可凭同一把 API Key 按秒调用 [HappyWan（`model: "happywan"`，至 12/14 限时官方 9 折 `$0.045/秒` 起）](https://apimodels.app/zh/models/happywan)、[Nano Banana 3](https://apimodels.app/zh/models/nano-banana-3)、[字节 Seedance 2.5](https://apimodels.app/zh/models/seedance-2.5)、可灵 4.0、Veo 3.1 等 190+ 款模型。[cases/](cases) 下所有作品均署名并链回原作者 X 帖文；[starter/happywan_api_quickstart.py](starter/happywan_api_quickstart.py) 为我方编写的零依赖调用示例脚本。
 
 ## 为什么从 922 条 X 抓取记录最终精选为 184 条（透明去重说明）
 
@@ -30,7 +30,7 @@ HappyWan（`Black Falcon` / `Wan 4.0`）于 **2026 年 12 月 4 日**首次在�
 - [快速入口：互动量最高的 10 个代表案例](#快速入口互动量最高的-10-个代表案例)
 - [从 184 条实测归纳的 7 条 HappyWan 提示词与 API 铁律](#从-184-条实测归纳的-7-条-happywan-提示词与-api-铁律)
 - [五大真实翻车边界（什么情况不要硬用 HappyWan）](#五大真实翻车边界什么情况不要硬用-happywan)
-- [通过网页工作台、API、SDK、ComfyUI 与 MCP 调用 HappyWan（$0.05/秒起）](#通过网页工作台apisdkcomfyui-与-mcp-调用-happywan005秒起)
+- [通过网页工作台、MCP 创作室、ComfyUI、SDK 与 API 调用 HappyWan（限时 9 折 $0.045/秒起）](#通过网页工作台apisdkcomfyui-与-mcp-调用-happywan005秒起)
 - [版权、署名与开源协议](#版权署名与开源协议)
 
 ## 快速入口：互动量最高的 10 个代表案例
@@ -281,13 +281,15 @@ HappyWan（`Black Falcon` / `Wan 4.0`）于 **2026 年 12 月 4 日**首次在�
 | HW183 | [45 秒零剪辑首抽冲击力实测(日本创作者 @brainbuster_st 对标 SD2.5)](cases/vs-seedance-benchmarks/HW183-45s-unedited-first-try-impact-test-compared-with-seedanc.md) | [@brainbuster_st](https://x.com/brainbuster_st) | 实测成片/横评说明 | 16:9 | [X 原帖](https://x.com/brainbuster_st/status/2129606199649939575) | [MP4](https://video.twimg.com/amplify_video/2129606129512812545/vid/avc1/854x480/Xto_0zjfxuNAMW5n.mp4?tag=29) |
 | HW184 | [65 秒竖屏葡语解析与盲测冠军样片展示(@oDaniloGato)](cases/vs-seedance-benchmarks/HW184-65s-vertical-portuguese-breakdown-arena-showcase-of-wan.md) | [@oDaniloGato](https://x.com/oDaniloGato) | 实测成片/横评说明 | 9:16 | [X 原帖](https://x.com/oDaniloGato/status/2129705113346326542) | [MP4](https://video.twimg.com/ext_tw_video/2129705072917360640/pu/vid/avc1/720x1280/ghI8UiQIjhQMq0sm.mp4?tag=12) |
 
-## 通过网页工作台、API、SDK、ComfyUI 与 MCP 调用 HappyWan（$0.05/秒起）
+## 通过网页工作台、API、SDK、ComfyUI 与 MCP 调用 HappyWan（限时 9 折 $0.045/秒起）
 
-HappyWan 永久正式版（GA，无预览期截止限制）已在 [apimodels.app](https://apimodels.app/zh/models/happywan) 开放全功能 7 模式网页工作台与统一异步视频端点 `POST https://api.apimodels.app/v1/video/generations`（`model: "happywan"` 与 `"happywan-prime"`）：
+HappyWan 永久正式版（GA，无预览期截止限制）已在 [apimodels.app](https://apimodels.app/zh/models/happywan) 开放全功能 7 模式网页工作台、[MCP 创作室（`/zh/mcp`）](https://apimodels.app/zh/mcp) 与统一异步视频端点 `POST https://api.apimodels.app/v1/video/generations`（`model: "happywan"` 与 `"happywan-prime"`）：
 
-- **Standard 标准档（`happywan`）：** **480P** `$0.05/秒` · **720P（默认）** `$0.10/秒` · **1080P** `$0.20/秒`（比 Seedance 2.5 标准秒价低 58%–70%）
-- **Prime 高速档（`happywan-prime`）：** **480P** `$0.0816/秒` · **720P** `$0.168/秒` · **1080P** `$0.336/秒` 输出（输入参考视频折算为 `$0.049 / $0.1008 / $0.2016 每秒`）
+- **限时官方 9 折优惠（至 `2026-12-14 00:00 UTC` / 北京时间 12 月 14 日 08:00）：**
+  - **Standard 标准档（`happywan`）：** **480P** `$0.045/秒` · **720P（默认）** `$0.09/秒` · **1080P** `$0.18/秒`（比 Seedance 2.5 低 **62%–73%**；常态官方原价 `$0.05 / $0.10 / $0.20 每秒`）
+  - **Prime 高速档（`happywan-prime`）：** **480P** `$0.07344/秒` · **720P** `$0.1512/秒` · **1080P** `$0.3024/秒` 输出（输入参考视频 `$0.0441 / $0.09072 / $0.18144 每秒`；常态 `$0.0816 / $0.168 / $0.336 每秒`）
 - **失败或审核拒单：** `$0.00` 不扣费 · **按量预付费**（注册赠 `$0.20` 体验金，`$10` 起充，结果保留 30 天）
+- **零代码 MCP 创作室与云端角色/音色资产库：** [`apimodels.app/zh/mcp`](https://apimodels.app/zh/mcp)（一键 OAuth 或 `.mcpb` 安装包接入 Claude Desktop、Cherry Studio、ChatGPT 与 WorkBuddy）
 - **创作者免 Key 中文在线工作台（新号送 75 免费积分，单次积分包不强制包月）：** [`happywan4.video/zh`](https://happywan4.video/zh) · [`happywan4.video`](https://happywan4.video)
 - **官方完整使用与提示词手册：** [`GUIDE.zh-CN.md`](GUIDE.zh-CN.md) · [`apimodels.app/zh/happywan-guide`](https://apimodels.app/zh/happywan-guide)
 - **开源 SDK、零显存 ComfyUI 节点与 Claude Code / Cursor MCP：** [`apimodels/happywan-sdk`](https://github.com/apimodels/happywan-sdk) · [`apimodels/ComfyUI-HappyWan`](https://github.com/apimodels/ComfyUI-HappyWan) · [`apimodels.app/zh/docs/mcp`](https://apimodels.app/zh/docs/mcp) · [`apimodels.app/zh/docs/happywan`](https://apimodels.app/zh/docs/happywan)
